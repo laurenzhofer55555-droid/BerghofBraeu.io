@@ -236,12 +236,12 @@
   </style>
   <!-- restliches CSS lädt, ohne den ersten Bildaufbau zu blockieren: früh holen (preload), als print-Stylesheet
        einbinden, js/main.js schaltet es auf alle Medien um (kein Inline-Handler → strenge Content-Security-Policy) -->
-  <link rel="preload" href="css/style.css?v=e8cb0847" as="style" />
-  <link rel="stylesheet" href="css/style.css?v=e8cb0847" media="print" id="css-main" />
-  <noscript><link rel="stylesheet" href="css/style.css?v=e8cb0847" /></noscript>
+  <link rel="preload" href="css/style.css?v=077274b4" as="style" />
+  <link rel="stylesheet" href="css/style.css?v=077274b4" media="print" id="css-main" />
+  <noscript><link rel="stylesheet" href="css/style.css?v=077274b4" /></noscript>
 
-  <!-- Altersabfrage, Herde, Linien und Winterausgabe (js/main.js) laden nach dem ersten Rendern -->
-  <script type="module" src="js/main.js?v=e8cb0847"></script>
+  <!-- Altersabfrage, Herde und Linien (js/main.js) laden nach dem ersten Rendern -->
+  <script type="module" src="js/main.js?v=077274b4"></script>
 </head>
 <body>
 
@@ -453,10 +453,12 @@
 
         <img
           class="berghof__drawing"
-          src="assets/img/berghof-zeichnung.webp"
-          width="1400" height="333"
+          src="assets/img/berghof-logo-1520.webp"
+          srcset="assets/img/berghof-logo-760.webp 760w, assets/img/berghof-logo-1520.webp 1520w"
+          sizes="(min-width: 872px) 760px, 90vw"
+          width="1520" height="524"
           loading="lazy" decoding="async"
-          alt="Zeichnung des Berghofs in Agatharied: Wohnhaus und Stadel mit Holzfassade, dahinter die Berge"
+          alt="Logo Berghof Hell: gezeichneter Berghof mit Wohnhaus und Stadel vor den Bergen, darunter der Schriftzug Berghof Hell"
         />
       </div>
     </section>
